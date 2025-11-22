@@ -1,0 +1,8 @@
+{
+  "src/index.tsx": {
+    "file": "main.js",
+    "name": "main",
+    "src": "src/index.tsx",
+    "isEntry": true
+  }
+}

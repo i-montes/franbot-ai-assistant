@@ -1,0 +1,35 @@
+{
+    "name": "franbot",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "WordPress Text Correction Plugin",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "zip": "npm run build && zip -r dist.zip dist",
+        "watch": "vite build --watch"
+    },
+    "dependencies": {
+        "@wordpress/blocks": "^15.8.0",
+        "clsx": "^2.0.0",
+        "lucide-react": "^0.292.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "tailwind-merge": "^2.0.0"
+    },
+    "devDependencies": {
+        "@types/wordpress__api-fetch": "^3.2.4",
+        "@types/wordpress__blocks": "^12.5.18",
+        "@types/wordpress__data": "^6.0.2",
+        "@vitejs/plugin-react": "^4.2.0",
+        "@wordpress/api-fetch": "^7.35.0",
+        "@wordpress/components": "^30.8.0",
+        "@wordpress/data": "^10.35.0",
+        "@wordpress/plugins": "^7.35.0",
+        "autoprefixer": "^10.4.16",
+        "postcss": "^8.4.31",
+        "tailwindcss": "^3.3.5",
+        "typescript": "^5.9.3",
+        "vite": "^5.0.0"
+    }
+}
